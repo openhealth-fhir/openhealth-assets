@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>OpenHealth — dark / transparent</title>
+<defs>
+<linearGradient id="tile" x2=".3" y2="1"><stop stop-color="#283244"/><stop offset="1" stop-color="#141b29"/></linearGradient>
+<linearGradient id="v" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#65fce3"/><stop offset=".5" stop-color="#35bdfd"/><stop offset="1" stop-color="#ad8bff"/></linearGradient>
+<linearGradient id="h" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#28f1dc"/><stop offset=".55" stop-color="#27aefc"/><stop offset="1" stop-color="#ae85ff"/></linearGradient>
+<linearGradient id="over" x2="1" y2="1"><stop stop-color="#00b5d0"/><stop offset="1" stop-color="#2355ed"/></linearGradient>
+<filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="24" result="blur"/><feOffset in="blur" dy="18" result="offset"/><feFlood flood-color="#000000" flood-opacity=".5" result="color"/><feComposite in="color" in2="offset" operator="in" result="shade"/><feMerge><feMergeNode in="shade"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="372" y="176" width="280" height="672" rx="125" fill="url(#v)"/>
+<rect x="170" y="366" width="684" height="292" rx="140" fill="url(#h)"/>
+<path d="M372 366H430C553 366 652 419 652 512S598 658 510 658H372Z" fill="url(#over)" opacity=".8"/>
+<path d="M312 526H403L430 502L459 551L495 416L529 615L569 502L595 526H712" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
